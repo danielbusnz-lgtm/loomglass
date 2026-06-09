@@ -1,8 +1,8 @@
 # loomglass
 
-An LLM observability dashboard. Point it at a [threadsmith](https://github.com/danielbusnz-lgtm/threadsmith) database and see every LLM call your apps make: what was sent, what came back, how many tokens, how long it took, and what it cost.
+A research observability dashboard. Point it at a [timemachine](https://github.com/danielbusnz-lgtm/timemachine) database and see every research job your agents run: the query, the as-of date, which sources got hit, how many results came back, cache hits, how long it took, and what it cost.
 
-threadsmith collects the data (it logs every proxied request to SQLite). loomglass is the screen you read it on: a filterable request list, cost and latency charts, and a trace viewer for any single call.
+timemachine collects the data (it logs every job to SQLite). loomglass is the screen you read it on: a filterable job list, cost and latency charts, and a trace viewer for any single job.
 
 Early days. Built with Next.js and Tailwind.
 
